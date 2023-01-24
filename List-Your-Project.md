@@ -1,5 +1,3 @@
-# List Your Project
-
 ## 1. Fork this repository
 
 ## 2. Add your project
