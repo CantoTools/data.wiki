@@ -4,10 +4,6 @@ To add a project to the repository, open a PR as shown in our docs.
 
 *We are working on improving the process of listing projects on canto.tools.*
 
-## Docs
-
-[View Documentation](./docs/0-intro.md)
-
 ## Disclaimer
 
 This is an open source, community-driven repository of projects being built on the Canto blockchain.
